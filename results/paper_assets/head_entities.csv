@@ -1,0 +1,457 @@
+list,category,name,twitter_screen_name,twitter_name,followers_count,in_socialvec
+paper,MusicalArtist,Justin Bieber,justinbieber,Justin Bieber,111215956.0,True
+paper,MusicalArtist,Katy Perry,katyperry,KATY PERRY,108525012.0,True
+paper,MusicalArtist,Rihanna,rihanna,Rihanna,96169997.0,True
+paper,MusicalArtist,Taylor Swift,taylorswift13,Taylor Swift,85988026.0,True
+paper,MusicalArtist,Ariana Grande,ArianaGrande,Ariana Grande,72794047.0,True
+paper,MusicalArtist,Justin Timberlake,jtimberlake,Justin Timberlake,64805844.0,True
+paper,MusicalArtist,Selena Gomez,selenagomez,Selena Gomez,60609293.0,True
+paper,MusicalArtist,Britney Spears,britneyspears,Britney Spears,56133229.0,True
+paper,MusicalArtist,Miley Cyrus,MileyCyrus,Miley Ray Cyrus,45008722.0,True
+paper,MusicalArtist,Wiz Khalifa,wizkhalifa,Wiz Khalifa,36295633.0,True
+paper,MusicalArtist,Kanye West,kanyewest,ye,29493380.0,True
+paper,MusicalArtist,Eminem,Eminem,Marshall Mathers,23029571.0,True
+paper,MusicalArtist,Nicki Minaj,NICKIMINAJ,YIKES,20528831.0,True
+paper,MusicalArtist,Snoop Dogg,SnoopDogg,Snoop Dogg,18446399.0,True
+paper,MusicalArtist,John Legend,johnlegend,John Legend,13437942.0,True
+paper,MusicalArtist,Kendrick Lamar,kendricklamar,Kendrick Lamar,11908013.0,True
+paper,MusicalArtist,The Weeknd,theweeknd,The Weeknd,11738788.0,True
+paper,MusicalArtist,Cher,cher,Cher,3794200.0,True
+paper,MusicalArtist,Megan Thee Stallion,theestallion,HOT GIRL MEG,2587158.0,True
+paper,MusicalArtist,Bette Midler,BetteMidler,Bette Midler,1929340.0,True
+paper,news,CNN Breaking News,cnnbrk,CNN Breaking News,57385221.0,True
+paper,news,The New York Times,nytimes,The New York Times,46204009.0,True
+paper,news,SportsCenter,SportsCenter,SportsCenter,36481309.0,True
+paper,news,BBC News (World),BBCWorld,BBC News (World),27715984.0,True
+paper,news,The Economist,TheEconomist,The Economist,24622783.0,True
+paper,news,Reuters,Reuters,Reuters,21747636.0,True
+paper,news,Fox News,FoxNews,Fox News,18910253.0,True
+paper,news,The Washington Post,washingtonpost,The Washington Post,15487060.0,True
+paper,news,ABC News,ABC,ABC News,15390534.0,True
+paper,news,The Associated Press,AP,The Associated Press,13991916.0,True
+paper,news,HuffPost,HuffPost,HuffPost,11492651.0,True
+paper,news,The Onion,TheOnion,The Onion,11429820.0,True
+paper,news,The Guardian,guardian,The Guardian,8672475.0,True
+paper,news,Bleacher Report,BleacherReport,Bleacher Report,8520296.0,True
+paper,news,NBC News,NBCNews,NBC News,7488418.0,True
+paper,news,USA TODAY,USATODAY,USA TODAY,4067832.0,True
+paper,news,MSNBC,MSNBC,MSNBC,3218106.0,True
+paper,news,New York Post,nypost,New York Post,1633809.0,True
+paper,news,Maddow Blog,MaddowBlog,Maddow Blog,1073140.0,True
+paper,news,One America News,OANN,One America News,724542.0,True
+paper,Comedian,Ellen DeGeneres,TheEllenShow,Ellen DeGeneres,80101425.0,True
+paper,Comedian,Jimmy Fallon,jimmyfallon,jimmy fallon,51954929.0,True
+paper,Comedian,Daniel Tosh,danieltosh,daniel tosh,25621986.0,True
+paper,Comedian,Stephen Colbert,StephenAtHome,Stephen Colbert,18816618.0,True
+paper,Comedian,Ricky Gervais,rickygervais,Ricky Gervais,14290867.0,True
+paper,Comedian,Sarah Silverman,SarahKSilverman,Sarah Silverman,12588884.0,True
+paper,Comedian,Jimmy Kimmel,jimmykimmel,Jimmy Kimmel,11757494.0,True
+paper,Comedian,Russell Brand,rustyrockets,Russell Brand,11521295.0,True
+paper,Comedian,Bill Maher,billmaher,Bill Maher,11070328.0,True
+paper,Comedian,Trevor Noah,Trevornoah,Trevor Noah,10509254.0,True
+paper,Comedian,Joe Rogan,joerogan,Joe Rogan,5950298.0,True
+paper,Comedian,Chris Rock,chrisrock,Chris Rock,5266305.0,True
+paper,Comedian,Seth Meyers,sethmeyers,Seth Meyers,5070030.0,True
+paper,Comedian,Amy Schumer,amyschumer,Amy Schumer,4670853.0,True
+paper,Comedian,Jerry Seinfeld,JerrySeinfeld,Jerry Seinfeld,4262983.0,True
+paper,Comedian,Jim Gaffigan,JimGaffigan,Jim Gaffigan,2974293.0,True
+paper,Comedian,David Spade,DavidSpade,David Spade,2772560.0,True
+paper,Comedian,Billy Eichner,billyeichner,billy eichner,2299373.0,True
+paper,Comedian,Brian Brushwood,shwood,Brian Brushwood,1727645.0,True
+paper,Comedian,Dave Chappelle,DaveChappelle,David Chappelle,641435.0,True
+paper,Politician,Barack Obama,BarackObama,Barack Obama,115819215.0,True
+paper,Politician,Donald Trump,realDonaldTrump,President Trump,29466570.0,True
+paper,Politician,Hillary Clinton,HillaryClinton,Hillary Clinton,27458427.0,True
+paper,Politician,Michelle Obama,MichelleObama,Michelle Obama,14880932.0,True
+paper,Politician,Bernie Sanders,BernieSanders,Bernie Sanders,11798141.0,True
+paper,Politician,Bill Clinton,BillClinton,Bill Clinton,11759330.0,True
+paper,Politician,Alexandria Ocasio-Cortez,AOC,Alexandria Ocasio-Cortez,6767292.0,True
+paper,Politician,Elizabeth Warren,SenWarren,Elizabeth Warren,5837417.0,True
+paper,Politician,Joe Biden,JoeBiden,Joe Biden,4936410.0,True
+paper,Politician,Nancy Pelosi,SpeakerPelosi,Nancy Pelosi,4446490.0,True
+paper,Politician,Kamala Harris,KamalaHarris,Kamala Harris,3564389.0,True
+paper,Politician,Chuck Schumer,SenSchumer,Chuck Schumer,2237122.0,True
+paper,Politician,Pete Buttigieg,PeteButtigieg,Pete Buttigieg,1847672.0,True
+paper,Politician,Beto O'Rourke,BetoORourke,Beto O'Rourke,1653922.0,True
+paper,Politician,Preet Bharara,PreetBharara,Preet Bharara,1297541.0,True
+paper,Politician,Ted Lieu,tedlieu,Ted Lieu,1285922.0,True
+paper,Politician,Rep. Eric Swalwell,RepSwalwell,Rep. Eric Swalwell,764925.0,True
+paper,Politician,Stacey Abrams,staceyabrams,Stacey Abrams,676555.0,True
+paper,Politician,Ron DeSantis,GovRonDeSantis,Ron DeSantis,463348.0,True
+paper,TelevisionStation,CNN,CNN,CNN,47152017.0,True
+paper,TelevisionStation,ESPN,espn,ESPN,35278307.0,True
+paper,TelevisionStation,BBC News (World),BBCWorld,BBC News (World),27715984.0,True
+paper,TelevisionStation,Fox News,FoxNews,Fox News,18910253.0,True
+paper,TelevisionStation,MTV,MTV,MTV,15837259.0,True
+paper,TelevisionStation,E! News,enews,E! News,11776951.0,True
+paper,TelevisionStation,Discovery,Discovery,Discovery,8623086.0,True
+paper,TelevisionStation,YouTube Creators,ytcreators,YouTube Creators #StayHome,6305920.0,True
+paper,TelevisionStation,Food Network,FoodNetwork,Food Network,4728320.0,True
+paper,TelevisionStation,NBA TV,NBATV,NBA TV,4593322.0,True
+paper,TelevisionStation,NFL Network,nflnetwork,NFL Network,3897614.0,True
+paper,TelevisionStation,E! Entertainment,eentertainment,E! Entertainment,3740031.0,True
+paper,TelevisionStation,The Weather Channel,weatherchannel,The Weather Channel,3694410.0,True
+paper,TelevisionStation,CNBC,CNBC,CNBC,3557369.0,True
+paper,TelevisionStation,MSNBC,MSNBC,MSNBC,3218106.0,True
+paper,TelevisionStation,NBC Entertainment,nbc,NBC Entertainment,2027316.0,True
+paper,TelevisionStation,CSPAN,cspan,CSPAN,2011351.0,True
+paper,TelevisionStation,Comedy Central,ComedyCentral,Comedy Central,1622679.0,True
+paper,TelevisionStation,One America News,OANN,One America News,724542.0,True
+paper,TelevisionStation,BlazeTV,BlazeTV,BlazeTV,223892.0,True
+paper,Actor,Jim Carrey,JimCarrey,Jim Carrey,18656698.0,True
+paper,Actor,Tom Hanks,tomhanks,Tom Hanks,16716394.0,True
+paper,Actor,Robert Downey Jr,RobertDowneyJr,Robert Downey Jr,14920855.0,True
+paper,Actor,Chris Evans,ChrisEvans,Chris Evans,13707054.0,True
+paper,Actor,Seth Rogen,Sethrogen,Seth Rogen,8383374.0,True
+paper,Actor,Chris Pratt,prattprattpratt,chris pratt,7680235.0,True
+paper,Actor,Anna Kendrick,AnnaKendrick47,Anna Kendrick,7369421.0,True
+paper,Actor,Chris Hemsworth,chrishemsworth,Chris Hemsworth,6736712.0,True
+paper,Actor,Mark Ruffalo,MarkRuffalo,Mark Ruffalo,6563395.0,True
+paper,Actor,Steve Carell,SteveCarell,Steve Carell,5765378.0,True
+paper,Actor,John Cleese,JohnCleese,John Cleese,5726534.0,True
+paper,Actor,Tom Holland,TomHolland1996,Tom Holland,4908695.0,True
+paper,Actor,Patrick Stewart,SirPatStew,Patrick Stewart,3471379.0,True
+paper,Actor,Kumail Nanjiani,kumailn,Kumail Nanjiani,2981038.0,True
+paper,Actor,James Woods,RealJamesWoods,James Woods,2338782.0,True
+paper,Actor,LeVar Burton,levarburton,LeVar Burton,1925718.0,True
+paper,Actor,Jordan Peele,JordanPeele,Jordan Peele,1663072.0,True
+paper,Actor,Steven Crowder,scrowder,Steven Crowder,1014555.0,True
+paper,Actor,Terrence K. Williams,w_terrence,Terrence K. Williams,836964.0,True
+paper,Actor,Ron Perlman,perlmutations,Ron Perlman,819146.0,True
+paper,TelevisionShow,SportsCenter,SportsCenter,SportsCenter,36481309.0,True
+paper,TelevisionShow,The Daily Show,TheDailyShow,The Daily Show,8567254.0,True
+paper,TelevisionShow,The Tonight Show,FallonTonight,The Tonight Show,4205253.0,True
+paper,TelevisionShow,Good Morning America,GMA,Good Morning America,3720157.0,True
+paper,TelevisionShow,South Park,SouthPark,South Park,3003119.0,True
+paper,TelevisionShow,Stranger Things,Stranger_Things,Stranger Things,2886859.0,True
+paper,TelevisionShow,NBA 2K,NBA2K,NBA 2K20,2816339.0,True
+paper,TelevisionShow,Saturday Night Live,nbcsnl,Saturday Night Live - SNL,2779051.0,True
+paper,TelevisionShow,Game Grumps,GameGrumps,Game Grumps,2291314.0,True
+paper,TelevisionShow,SpongeBob,SpongeBob,SpongeBob,2286496.0,True
+paper,TelevisionShow,Mark R. Levin,marklevinshow,Mark R. Levin,2117138.0,True
+paper,TelevisionShow,Entertainment Tonight,etnow,Entertainment Tonight,1588581.0,True
+paper,TelevisionShow,World News Tonight,ABCWorldNews,World News Tonight,1424610.0,True
+paper,TelevisionShow,FOX & friends,foxandfriends,FOX & friends,1358517.0,True
+paper,TelevisionShow,Maddow Blog,MaddowBlog,Maddow Blog,1073140.0,True
+paper,TelevisionShow,PBS NewsHour,NewsHour,PBS NewsHour,1066525.0,True
+paper,TelevisionShow,60 Minutes,60Minutes,60 Minutes,1063901.0,True
+paper,TelevisionShow,NBC Nightly News with Lester Holt,NBCNightlyNews,NBC Nightly News with Lester Holt,1007627.0,True
+paper,TelevisionShow,Animal Crossing,animalcrossing,Tom Nook,813950.0,True
+paper,TelevisionShow,Morning Joe,Morning_Joe,Morning Joe,654402.0,True
+paper,SportsTeam,Golden State Warriors,warriors,Golden State Warriors,6479945.0,True
+paper,SportsTeam,Miami HEAT,MiamiHEAT,Miami HEAT,4725453.0,True
+paper,SportsTeam,FaZe Clan,FaZeClan,FaZe Clan,4347394.0,True
+paper,SportsTeam,Chicago Bulls,chicagobulls,Chicago Bulls,4141374.0,True
+paper,SportsTeam,Boston Celtics,celtics,Boston Celtics,3557548.0,True
+paper,SportsTeam,New York Yankees,Yankees,New York Yankees,3469371.0,True
+paper,SportsTeam,Cleveland Cavaliers,cavs,Cleveland Cavaliers,3271096.0,True
+paper,SportsTeam,Denver Broncos,Broncos,Denver Broncos,2655723.0,True
+paper,SportsTeam,Chicago Cubs,Cubs,Chicago Cubs,2576771.0,True
+paper,SportsTeam,Green Bay Packers,packers,Green Bay Packers,2305058.0,True
+paper,SportsTeam,San Francisco 49ers,49ers,San Francisco 49ers,2192316.0,True
+paper,SportsTeam,Los Angeles Dodgers,Dodgers,Los Angeles Dodgers,2189869.0,True
+paper,SportsTeam,New York Knicks,nyknicks,NEW YORK KNICKS,2174968.0,True
+paper,SportsTeam,Boston Red Sox,RedSox,Red Sox,2138902.0,True
+paper,SportsTeam,Chicago Bears,ChicagoBears,Chicago Bears,1812824.0,True
+paper,SportsTeam,Las Vegas Raiders,Raiders,Las Vegas Raiders,1675486.0,True
+paper,SportsTeam,Kansas City Chiefs,Chiefs,Kansas City Chiefs,1546004.0,True
+paper,SportsTeam,Atlanta Braves,Braves,Atlanta Braves,1317382.0,True
+paper,SportsTeam,New York Jets,nyjets,New York Jets,1247802.0,True
+paper,SportsTeam,New York Mets,Mets,New York Mets,1088247.0,True
+paper,fashion,H&M,hm,H&M,8351822.0,True
+paper,fashion,Louis Vuitton,LouisVuitton,Louis Vuitton,7505839.0,True
+paper,fashion,Versace,Versace,VERSACE,4802985.0,True
+paper,fashion,Lacoste,LACOSTE,Lacoste,1005552.0,True
+paper,fashion,Under Armour,UnderArmour,Under Armour,970512.0,True
+paper,fashion,Balenciaga,BALENCIAGA,Balenciaga,807463.0,True
+paper,fashion,Levi's,LEVIS,Levi's®,774808.0,True
+paper,fashion,Hugo Boss,HUGOBOSS,HUGO BOSS Corporate,700082.0,True
+paper,fashion,Nautica,nautica,Nautica,281865.0,True
+paper,fashion,Stüssy,Stussy,Stüssy,225116.0,True
+paper,fashion,FashionNova,FashionNova,FashionNova,157550.0,True
+paper,fashion,Juicy Couture,juicycouture,Juicy Couture,135343.0,True
+paper,fashion,Ann Taylor,AnnTaylor,Ann Taylor,75596.0,True
+paper,fashion,Tillys,Tillys,Tillys,63210.0,True
+paper,fashion,Nine West,NineWest,Nine West,48118.0,True
+paper,fashion,True Religion,TrueReligion,True Religion,46486.0,True
+paper,fashion,Henri Bendel,HenriBendel,Henri Bendel,42406.0,True
+paper,fashion,prAna,prAna,prAna,40871.0,True
+paper,fashion,Hanes,Hanes,Hanes,25228.0,True
+paper,fashion,Legendary Whitetails,DeerGear,Legendary Whitetails,20642.0,True
+paper,Journalist,Ezra Klein,ezraklein,Ezra Klein,2585971.0,True
+paper,Journalist,Chris Hayes,chrislhayes,Chris Hayes,2081116.0,True
+paper,Journalist,Joy Reid,JoyAnnReid,Joy Reid,1575638.0,True
+paper,Journalist,Chris Cuomo,ChrisCuomo,Christopher C. Cuomo,1480999.0,True
+paper,Journalist,Jim Acosta,Acosta,Jim Acosta,1441324.0,True
+paper,Journalist,Maggie Haberman,maggieNYT,Maggie Haberman,1267583.0,True
+paper,Journalist,David Corn,DavidCornDC,David Corn,812891.0,True
+paper,Journalist,David Fahrenthold,Fahrenthold,David Fahrenthold,714788.0,True
+paper,Journalist,Daniel Dale,ddale8,Daniel Dale,710363.0,True
+paper,Journalist,Katy Tur,KatyTurNBC,Katy Tur,709785.0,True
+paper,Journalist,Ari Melber,AriMelber,Ari Melber,654669.0,True
+paper,Journalist,April D. Ryan,AprilDRyan,AprilDRyan,601746.0,True
+paper,Journalist,Robert Costa,costareports,Robert Costa,549343.0,True
+paper,Journalist,Stephanie Ruhle,SRuhle,Stephanie Ruhle,495156.0,True
+paper,Journalist,Philip Rucker,PhilipRucker,Philip Rucker,456555.0,True
+paper,Journalist,Kaitlan Collins,kaitlancollins,Kaitlan Collins,291992.0,True
+paper,Journalist,Aaron Rupar,atrupar,Aaron Rupar,268891.0,True
+paper,Journalist,Benny Johnson,bennyjohnson,Benny,248385.0,True
+paper,Journalist,Jonathan Swan,jonathanvswan,Jonathan Swan,236659.0,True
+paper,Journalist,Elie Mystal,ElieNYC,Elie Mystal,121543.0,True
+paper,TelevisionHost,Laura Ingraham,IngrahamAngle,Laura Ingraham,3304497.0,True
+paper,TelevisionHost,Lou Dobbs,LouDobbs,Lou Dobbs,2132650.0,True
+paper,TelevisionHost,Adam Richman,AdamRichman,Adam Richman,618758.0,True
+paper,TelevisionHost,Buddy Valastro,CakeBossBuddy,Buddy Valastro,581553.0,True
+paper,TelevisionHost,Steve Inskeep,NPRinskeep,Steve Inskeep,298612.0,True
+paper,TelevisionHost,Guy Adami,GuyAdami,Guy Adami,297806.0,True
+paper,TelevisionHost,Jeff Zeleny,jeffzeleny,Jeff Zeleny,279181.0,True
+paper,TelevisionHost,Cari Champion,CariChampion,Cari Champion,247486.0,True
+paper,TelevisionHost,Jenna Compono,JennaCompono,Jenna Compono,177645.0,True
+paper,TelevisionHost,Abby Huntsman,HuntsmanAbby,Abby Huntsman,168462.0,True
+paper,TelevisionHost,Nicole Curtis,nicolecurtis,Nicole Curtis,129835.0,True
+paper,TelevisionHost,Mel Robbins,melrobbins,Mel Robbins,122513.0,True
+paper,TelevisionHost,Clayton Morris,ClaytonMorris,Clayton Morris,101820.0,True
+paper,TelevisionHost,Ty Pennington,typennington,Ty Pennington,99471.0,True
+paper,TelevisionHost,Kacie McDonnell,KacieMcDonnell,Kacie McDonnell,83625.0,True
+paper,TelevisionHost,Gio Benitez,GioBenitez,Gio Benitez,65510.0,True
+paper,TelevisionHost,Pat Kiernan,patkiernan,Pat Kiernan,52731.0,True
+paper,TelevisionHost,Matt Gutman,mattgutmanABC,Matt Gutman,51958.0,True
+paper,TelevisionHost,Ziya Tong,ziyatong,𝕨𝕒𝕤𝕙 𝕪𝕠𝕦𝕣 𝕙𝕒𝕟𝕕𝕤 🧼,38328.0,True
+paper,TelevisionHost,Lulu Miller,lmillernpr,Lulu Miller,28452.0,True
+paper,Film,The Divergent Series,Divergent,TheDivergentSeries,591863.0,True
+paper,Film,Ted,WhatTedSaid,Ted,565649.0,True
+paper,Film,Sense8,sense8,Sense8,317135.0,True
+paper,Film,Star Trek,StarTrekMovie,Star Trek,163172.0,True
+paper,Film,Frozen 2,DisneyFrozen,Disney's Frozen 2,148200.0,True
+paper,Film,Paddington,paddingtonbear,Paddington,133366.0,True
+paper,Film,Toy Story 4,toystory,Toy Story 4,132506.0,True
+paper,Film,La La Land,LaLaLand,La La Land,74568.0,True
+paper,Film,Cowspiracy,Cowspiracy,Cowspiracy,54127.0,True
+paper,Film,The Hateful Eight,thehatefuleight,The Hateful Eight,50375.0,True
+paper,Film,An Open Secret,AnOpenSecret,An Open Secret,49151.0,True
+paper,Film,Sausage Party,sausage_party,Sausage Party Movie,48197.0,True
+paper,Film,Demon House,TheDemonHouse,Demon House,43109.0,True
+paper,Film,Blade Runner 2049,bladerunner,#BladeRunner 2049,39324.0,True
+paper,Film,The Peanuts Movie,PeanutsMovie,The Peanuts Movie,31843.0,True
+paper,Film,The Good Fight,thegoodfight,The Good Fight,28174.0,True
+paper,Film,historycenter,HistoryCenter,historycenter,24495.0,True
+paper,Film,Hidden Figures,HiddenFigures,Hidden Figures,24288.0,True
+paper,Resturants,McDonald's,McDonalds,McDonald's,4500000.0,True
+paper,Resturants,KFC,kfc,KFC,1500000.0,True
+paper,Resturants,Chipotle,ChipotleTweets,Chipotle,1300000.0,True
+paper,Resturants,Whataburger,Whataburger,Whataburger®,1100000.0,True
+paper,Resturants,Chick-fil-A,ChickfilA,"Chick-fil-A, Inc.",1000000.0,True
+paper,Resturants,Buffalo Wild Wings,BWWings,Buffalo Wild Wings,590900.0,True
+paper,Resturants,Applebee's,Applebees,Applebee's,538200.0,True
+paper,Resturants,Dairy Queen,DairyQueen,Dairy Queen,516200.0,True
+paper,Resturants,Steak 'n Shake,SteaknShake,Steak 'n Shake,463500.0,True
+paper,Resturants,Chili's Grill & Bar,Chilis,Chili's Grill & Bar,440500.0,True
+paper,Resturants,Sonic Drive-In,sonicdrivein,Sonic Drive-In,387600.0,True
+paper,Resturants,Denny's,DennysDiner,Denny's,386900.0,True
+paper,Resturants,TGI Fridays,TGIFridays,TGI Fridays,205800.0,True
+paper,Resturants,Jack in the Box,JackBox,Jack in the Box,163900.0,True
+paper,Resturants,Hooters,Hooters,Hootie,143700.0,True
+paper,Resturants,Cracker Barrel,CrackerBarrel,Cracker Barrel,134900.0,True
+paper,Resturants,Raising Cane's,raisingcanes,Raising Cane's,112900.0,True
+paper,Resturants,Texas Roadhouse,texasroadhouse,Texas Roadhouse,103200.0,True
+paper,Resturants,Zaxby's,Zaxbys,Zaxby's,95500.0,True
+paper,Resturants,White Castle,WhiteCastle,White Castle,87700.0,True
+paper,cars,Mercedes-Benz,MercedesBenz,MercedesBenz,3900000.0,True
+paper,cars,BMW,BMW,BMW,2600000.0,True
+paper,cars,Lamborghini,Lamborghini,Lamborghini,2300000.0,True
+paper,cars,Porsche,Porsche,Porsche,2200000.0,True
+paper,cars,Audi,Audi,Audi,1900000.0,True
+paper,cars,Ford,Ford,Ford,1400000.0,True
+paper,cars,Ferrari,Ferrari,Ferrari,1300000.0,True
+paper,cars,Jaguar,Jaguar,Jaguar,1200000.0,True
+paper,cars,Chevrolet,chevrolet,chevrolet,1100010.0,True
+paper,cars,Jeep,Jeep,Jeep,1100005.0,True
+paper,cars,Honda,Honda,Honda,1100003.0,True
+paper,cars,Rolls-Royce,rollsroycecars,rollsroycecars,1100000.0,True
+paper,cars,Bugatti,Bugatti,Bugatti,1000000.0,True
+paper,cars,Toyota,Toyota,Toyota,929800.0,True
+paper,cars,Nissan,Nissan,Nissan,751000.0,True
+paper,cars,Subaru,subaru_usa,subaru_usa,480200.0,True
+paper,cars,Kia,Kia,Kia,352700.0,True
+paper,cars,Rivian,Rivian,Rivian,238200.0,True
+paper,cars,Volvo,VolvoCarUSA,VolvoCarUSA,237700.0,True
+followers,MusicalArtist,Justin Bieber,justinbieber,Justin Bieber,111215956.0,True
+followers,MusicalArtist,Katy Perry,katyperry,KATY PERRY,108525012.0,True
+followers,MusicalArtist,Rihanna,rihanna,Rihanna,96169997.0,True
+followers,MusicalArtist,Taylor Swift,taylorswift13,Taylor Swift,85988026.0,True
+followers,MusicalArtist,Ariana Grande,ArianaGrande,Ariana Grande,72794047.0,True
+followers,MusicalArtist,Justin Timberlake,jtimberlake,Justin Timberlake,64805844.0,True
+followers,MusicalArtist,Selena Gomez,selenagomez,Selena Gomez,60609293.0,True
+followers,MusicalArtist,Britney Spears,britneyspears,Britney Spears,56133229.0,True
+followers,MusicalArtist,Shakira,shakira,Shakira,52223013.0,True
+followers,MusicalArtist,Miley Cyrus,MileyCyrus,Miley Ray Cyrus,45008722.0,True
+followers,MusicalArtist,Niall Horan,NiallOfficial,Niall Horan,39462884.0,True
+followers,MusicalArtist,Wiz Khalifa,wizkhalifa,Wiz Khalifa,36295633.0,True
+followers,MusicalArtist,Harry Styles,Harry_Styles,Harry Styles.,34238311.0,True
+followers,MusicalArtist,Louis Tomlinson,Louis_Tomlinson,Louis Tomlinson,33647240.0,True
+followers,MusicalArtist,Chris Brown,chrisbrown,Chris Brown,31753820.0,True
+followers,MusicalArtist,Alicia Keys,aliciakeys,Alicia Keys,30178174.0,True
+followers,MusicalArtist,Kanye West,kanyewest,ye,29493380.0,True
+followers,MusicalArtist,Zayn Malik,zaynmalik,zayn,28549665.0,True
+followers,MusicalArtist,Adele,Adele,Adele,27290717.0,True
+followers,MusicalArtist,Shawn Mendes,ShawnMendes,Shawn Mendes,25028646.0,True
+followers,news,CNN Breaking News,cnnbrk,CNN Breaking News,57385221.0,True
+followers,news,CNN,CNN,CNN,47152017.0,True
+followers,news,The New York Times,nytimes,The New York Times,46204009.0,True
+followers,news,SportsCenter,SportsCenter,SportsCenter,36481309.0,True
+followers,news,BBC News (World),BBCWorld,BBC News (World),27715984.0,True
+followers,news,The Economist,TheEconomist,The Economist,24622783.0,True
+followers,news,Reuters,Reuters,Reuters,21747636.0,True
+followers,news,Fox News,FoxNews,Fox News,18910253.0,True
+followers,news,The Washington Post,washingtonpost,The Washington Post,15487060.0,True
+followers,news,ABC News,ABC,ABC News,15390534.0,True
+followers,news,The Associated Press,AP,The Associated Press,13991916.0,True
+followers,news,HuffPost,HuffPost,HuffPost,11492651.0,True
+followers,news,The Onion,TheOnion,The Onion,11429820.0,True
+followers,news,CNN International,cnni,CNN International,10320872.0,True
+followers,news,TechCrunch,TechCrunch,TechCrunch,10139239.0,True
+followers,news,Rachel Maddow,maddow,Rachel Maddow MSNBC,10034804.0,True
+followers,news,Mashable,mashable,Mashable,9789395.0,True
+followers,news,Breaking News,BreakingNews,Breaking News,9521994.0,True
+followers,news,The Guardian,guardian,The Guardian,8672475.0,True
+followers,news,Bleacher Report,BleacherReport,Bleacher Report,8520296.0,True
+followers,Comedian,Ellen DeGeneres,TheEllenShow,Ellen DeGeneres,80101425.0,True
+followers,Comedian,Jimmy Fallon,jimmyfallon,jimmy fallon,51954929.0,True
+followers,Comedian,Daniel Tosh,danieltosh,daniel tosh,25621986.0,True
+followers,Comedian,Stephen Colbert,StephenAtHome,Stephen Colbert,18816618.0,True
+followers,Comedian,Ricky Gervais,rickygervais,Ricky Gervais,14290867.0,True
+followers,Comedian,Sarah Silverman,SarahKSilverman,Sarah Silverman,12588884.0,True
+followers,Comedian,Jimmy Kimmel,jimmykimmel,Jimmy Kimmel,11757494.0,True
+followers,Comedian,Russell Brand,rustyrockets,Russell Brand,11521295.0,True
+followers,Comedian,Bill Maher,billmaher,Bill Maher,11070328.0,True
+followers,Comedian,Trevor Noah,Trevornoah,Trevor Noah,10509254.0,True
+followers,Comedian,Jimmy Carr,jimmycarr,Jimmy Carr,6796468.0,True
+followers,Comedian,Joe Rogan,joerogan,Joe Rogan,5950298.0,True
+followers,Comedian,Chris Rock,chrisrock,Chris Rock,5266305.0,True
+followers,Comedian,Seth Meyers,sethmeyers,Seth Meyers,5070030.0,True
+followers,Comedian,Amy Schumer,amyschumer,Amy Schumer,4670853.0,True
+followers,Comedian,Jerry Seinfeld,JerrySeinfeld,Jerry Seinfeld,4262983.0,True
+followers,Comedian,Bill Bailey,BillBailey,Bill Bailey,3371509.0,True
+followers,Comedian,Jim Gaffigan,JimGaffigan,Jim Gaffigan,2974293.0,True
+followers,Comedian,David Spade,DavidSpade,David Spade,2772560.0,True
+followers,Comedian,Craig Ferguson,CraigyFerg,Craig Ferguson,2742640.0,True
+followers,Politician,Barack Obama,BarackObama,Barack Obama,115819215.0,True
+followers,Politician,Donald Trump,realDonaldTrump,President Trump,29466570.0,True
+followers,Politician,Hillary Clinton,HillaryClinton,Hillary Clinton,27458427.0,True
+followers,Politician,President Obama (archived),POTUS44,President Obama,14899481.0,True
+followers,Politician,Michelle Obama,MichelleObama,Michelle Obama,14880932.0,True
+followers,Politician,Bernie Sanders,BernieSanders,Bernie Sanders,11798141.0,True
+followers,Politician,Bill Clinton,BillClinton,Bill Clinton,11759330.0,True
+followers,Politician,Alexandria Ocasio-Cortez,AOC,Alexandria Ocasio-Cortez,6767292.0,True
+followers,Politician,First Lady Michelle Obama (archived),FLOTUS44,First Lady- Archived,6606728.0,True
+followers,Politician,Elizabeth Warren,SenWarren,Elizabeth Warren,5837417.0,True
+followers,Politician,Justin Trudeau,JustinTrudeau,Justin Trudeau,4949250.0,True
+followers,Politician,Joe Biden,JoeBiden,Joe Biden,4936410.0,True
+followers,Politician,Arnold Schwarzenegger,Schwarzenegger,Arnold,4631879.0,True
+followers,Politician,Mike Pence,Mike_Pence,Mike Pence,4627671.0,True
+followers,Politician,Cory Booker,CoryBooker,Cory Booker,4485465.0,True
+followers,Politician,Nancy Pelosi,SpeakerPelosi,Nancy Pelosi,4446490.0,True
+followers,Politician,Marco Rubio,marcorubio,Marco Rubio,4132629.0,True
+followers,Politician,Ted Cruz,tedcruz,Ted Cruz,3677116.0,True
+followers,Politician,Kamala Harris,KamalaHarris,Kamala Harris,3564389.0,True
+followers,Politician,John Kerry,JohnKerry,John Kerry,3381459.0,True
+followers,TelevisionStation,CNN Breaking News,cnnbrk,CNN Breaking News,57385221.0,True
+followers,TelevisionStation,CNN,CNN,CNN,47152017.0,True
+followers,TelevisionStation,ESPN,espn,ESPN,35278307.0,True
+followers,TelevisionStation,BBC News (World),BBCWorld,BBC News (World),27715984.0,True
+followers,TelevisionStation,Fox News,FoxNews,Fox News,18910253.0,True
+followers,TelevisionStation,CNN en Español,CNNEE,CNN en Español,18478126.0,True
+followers,TelevisionStation,MTV,MTV,MTV,15837259.0,True
+followers,TelevisionStation,E! News,enews,E! News,11776951.0,True
+followers,TelevisionStation,CNN International,cnni,CNN International,10320872.0,True
+followers,TelevisionStation,Discovery,Discovery,Discovery,8623086.0,True
+followers,TelevisionStation,Sky Sports News,SkySportsNews,Sky Sports News,7425482.0,True
+followers,TelevisionStation,YouTube Creators,ytcreators,YouTube Creators #StayHome,6305920.0,True
+followers,TelevisionStation,Food Network,FoodNetwork,Food Network,4728320.0,True
+followers,TelevisionStation,Sky Sports Premier League,SkySportsPL,Sky Sports Premier League,4718077.0,True
+followers,TelevisionStation,NBA TV,NBATV,NBA TV,4593322.0,True
+followers,TelevisionStation,NFL Network,nflnetwork,NFL Network,3897614.0,True
+followers,TelevisionStation,Nickelodeon,Nickelodeon,Nickelodeon,3888527.0,True
+followers,TelevisionStation,E! Entertainment,eentertainment,E! Entertainment,3740031.0,True
+followers,TelevisionStation,The Weather Channel,weatherchannel,The Weather Channel,3694410.0,True
+followers,TelevisionStation,CNBC,CNBC,CNBC,3557369.0,True
+followers,Actor,Jennifer Lopez,JLo,Jennifer Lopez,45219187.0,True
+followers,Actor,Jim Carrey,JimCarrey,Jim Carrey,18656698.0,True
+followers,Actor,Tom Hanks,tomhanks,Tom Hanks,16716394.0,True
+followers,Actor,Robert Downey Jr,RobertDowneyJr,Robert Downey Jr,14920855.0,True
+followers,Actor,Chris Evans,ChrisEvans,Chris Evans,13707054.0,True
+followers,Actor,Aziz Ansari,azizansari,Aziz Ansari,10646662.0,True
+followers,Actor,Cole Sprouse,colesprouse,Cole M. Sprouse,9915329.0,True
+followers,Actor,Lindsay Lohan,lindsaylohan,Lindsay Lohan,8649382.0,True
+followers,Actor,Seth Rogen,Sethrogen,Seth Rogen,8383374.0,True
+followers,Actor,Channing Tatum,channingtatum,Channing Tatum,8297708.0,True
+followers,Actor,Chris Pratt,prattprattpratt,chris pratt,7680235.0,True
+followers,Actor,Anna Kendrick,AnnaKendrick47,Anna Kendrick,7369421.0,True
+followers,Actor,Eva Longoria,EvaLongoria,Eva Longoria Baston,7150329.0,True
+followers,Actor,Chris Hemsworth,chrishemsworth,Chris Hemsworth,6736712.0,True
+followers,Actor,Mark Ruffalo,MarkRuffalo,Mark Ruffalo,6563395.0,True
+followers,Actor,Steve Carell,SteveCarell,Steve Carell,5765378.0,True
+followers,Actor,John Cleese,JohnCleese,John Cleese,5726534.0,True
+followers,Actor,Taraji P. Henson,TherealTaraji,Taraji P. Henson,5457625.0,True
+followers,Actor,Kerry Washington,kerrywashington,kerry washington,5334194.0,True
+followers,Actor,Tom Holland,TomHolland1996,Tom Holland,4908695.0,True
+followers,TelevisionShow,SportsCenter,SportsCenter,SportsCenter,36481309.0,True
+followers,TelevisionShow,The Daily Show,TheDailyShow,The Daily Show,8567254.0,True
+followers,TelevisionShow,The Big Bang Theory,bigbangtheory,The Big Bang Theory,4542738.0,True
+followers,TelevisionShow,The Tonight Show,FallonTonight,The Tonight Show,4205253.0,True
+followers,TelevisionShow,Pretty Little Liars,PLLTVSeries,Pretty Little Liars,4149928.0,True
+followers,TelevisionShow,VeryBritishProblems,SoVeryBritish,VeryBritishProblems,4017646.0,True
+followers,TelevisionShow,Good Morning America,GMA,Good Morning America,3720157.0,True
+followers,TelevisionShow,South Park,SouthPark,South Park,3003119.0,True
+followers,TelevisionShow,Stranger Things,Stranger_Things,Stranger Things,2886859.0,True
+followers,TelevisionShow,NBA 2K,NBA2K,NBA 2K20,2816339.0,True
+followers,TelevisionShow,Saturday Night Live,nbcsnl,Saturday Night Live - SNL,2779051.0,True
+followers,TelevisionShow,The Vampire Diaries,cwtvd,The Vampire Diaries,2550814.0,True
+followers,TelevisionShow,Larry King,kingsthings,Larry King,2493662.0,True
+followers,TelevisionShow,Channel 4 News,Channel4News,Channel 4 News,2314231.0,True
+followers,TelevisionShow,The Sims,TheSims,The Sims,2308566.0,True
+followers,TelevisionShow,Game Grumps,GameGrumps,Game Grumps,2291314.0,True
+followers,TelevisionShow,SpongeBob,SpongeBob,SpongeBob,2286496.0,True
+followers,TelevisionShow,Mark R. Levin,marklevinshow,Mark R. Levin,2117138.0,True
+followers,TelevisionShow,American Idol,AmericanIdol,American Idol,2022471.0,True
+followers,TelevisionShow,Duck Dynasty,DuckDynastyAE,Duck Dynasty,1936625.0,True
+followers,SportsTeam,Golden State Warriors,warriors,Golden State Warriors,6479945.0,True
+followers,SportsTeam,Miami HEAT,MiamiHEAT,Miami HEAT,4725453.0,True
+followers,SportsTeam,FaZe Clan,FaZeClan,FaZe Clan,4347394.0,True
+followers,SportsTeam,Chicago Bulls,chicagobulls,Chicago Bulls,4141374.0,True
+followers,SportsTeam,Boston Celtics,celtics,Boston Celtics,3557548.0,True
+followers,SportsTeam,New York Yankees,Yankees,New York Yankees,3469371.0,True
+followers,SportsTeam,Cleveland Cavaliers,cavs,Cleveland Cavaliers,3271096.0,True
+followers,SportsTeam,OpTic Gaming,OpTicGaming,OpTic Gaming™,3228266.0,True
+followers,SportsTeam,Houston Rockets,HoustonRockets,Houston Rockets,3069943.0,True
+followers,SportsTeam,Denver Broncos,Broncos,Denver Broncos,2655723.0,True
+followers,SportsTeam,Chicago Cubs,Cubs,Chicago Cubs,2576771.0,True
+followers,SportsTeam,Scuderia Ferrari,ScuderiaFerrari,Scuderia Ferrari,2574562.0,True
+followers,SportsTeam,Chicago Blackhawks,NHLBlackhawks,Chicago Blackhawks,2474141.0,True
+followers,SportsTeam,Atlanta Falcons,AtlantaFalcons,Atlanta Falcons,2380911.0,True
+followers,SportsTeam,Green Bay Packers,packers,Green Bay Packers,2305058.0,True
+followers,SportsTeam,Toronto Blue Jays,BlueJays,Toronto Blue Jays,2260842.0,True
+followers,SportsTeam,San Francisco 49ers,49ers,San Francisco 49ers,2192316.0,True
+followers,SportsTeam,Los Angeles Dodgers,Dodgers,Los Angeles Dodgers,2189869.0,True
+followers,SportsTeam,Toronto Raptors,Raptors,Toronto Raptors,2180554.0,True
+followers,SportsTeam,New York Knicks,nyknicks,NEW YORK KNICKS,2174968.0,True
+followers,Journalist,Ezra Klein,ezraklein,Ezra Klein,2585971.0,True
+followers,Journalist,Chris Hayes,chrislhayes,Chris Hayes,2081116.0,True
+followers,Journalist,Chuck Todd,chucktodd,Chuck Todd,2077203.0,True
+followers,Journalist,Joy Reid,JoyAnnReid,Joy Reid,1575638.0,True
+followers,Journalist,Chris Cuomo,ChrisCuomo,Christopher C. Cuomo,1480999.0,True
+followers,Journalist,Jim Acosta,Acosta,Jim Acosta,1441324.0,True
+followers,Journalist,Marc Stein,TheSteinLine,Marc Stein,1384742.0,True
+followers,Journalist,Kara Swisher,karaswisher,Kara Swisher,1346332.0,True
+followers,Journalist,Maggie Haberman,maggieNYT,Maggie Haberman,1267583.0,True
+followers,Journalist,Mehdi Hasan,mehdirhasan,Mehdi Hasan,847263.0,True
+followers,Journalist,David Corn,DavidCornDC,David Corn,812891.0,True
+followers,Journalist,Katie Pavlich,KatiePavlich,Katie Pavlich,736233.0,True
+followers,Journalist,David Fahrenthold,Fahrenthold,David Fahrenthold,714788.0,True
+followers,Journalist,Daniel Dale,ddale8,Daniel Dale,710363.0,True
+followers,Journalist,Katy Tur,KatyTurNBC,Katy Tur,709785.0,True
+followers,Journalist,Melissa Harris-Perry,MHarrisPerry,Melissa Harris-Perry,680687.0,True
+followers,Journalist,Chris Cillizza,CillizzaCNN,Chris Cillizza,663376.0,True
+followers,Journalist,Ari Melber,AriMelber,Ari Melber,654669.0,True
+followers,Journalist,Wesley Lowery,WesleyLowery,Wesley,606586.0,True
+followers,Journalist,April D. Ryan,AprilDRyan,AprilDRyan,601746.0,True
