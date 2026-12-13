@@ -1,13 +1,18 @@
 """
 Paper version of Figure 4: overall MAP per method for the head (ranks 1-20) and torso (ranks 81-100) entities,
-GPT-6 Luna and Claude Haiku 5.5, with significance markers. Organizations and likely bots are left out
-(results/excluded_users.csv), as in results_v4.html.
+GPT-6 Luna and Claude Haiku 5.5, with significance markers.
 
-    python make_paper_figure4.py
+    python make_paper_figure4.py [--version v3|v2]
+
+v3 (default) reads the v3 results: every "50 names" prompt lists 50 named accounts, and the organizations and likely
+bots are replaced by other users from the same seeded draw (results/llm/sample_v3_users.csv). v2 reads the v2 results
+and leaves those users out (results/excluded_users.csv), as in results_v4.html.
 
 Writes results/paper_assets/figure4_methods.{png,pdf} (2 x 2 panels), one file per panel and figure4_caption.tex.
 Markers are paired Wilcoxon tests over users: * vs. the LLM with no user information, † vs. demographics.
 """
+import argparse
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -31,11 +36,13 @@ NOTE = ("Markers are paired Wilcoxon tests over users: * vs. the LLM with no use
         "condition (*/† p < 0.05, **/†† p < 0.01, ***/††† p < 0.001, n.s. not significant).")
 
 
-def load():
+def load(version):
     excluded = set(pd.read_csv(ROOT / "results" / "excluded_users.csv")["user"])
-    luna = pd.read_csv(LLM / "demographics_v2_per_user.csv.gz")
-    haiku = pd.read_csv(LLM / "demographics_v2_claude-haiku-5-5_per_user.csv.gz").merge(
+    luna = pd.read_csv(LLM / f"demographics_{version}_per_user.csv.gz")
+    haiku = pd.read_csv(LLM / f"demographics_{version}_claude-haiku-5-5_per_user.csv.gz").merge(
         luna[["user", "band", "random", "popularity", "socialvec"]], on=["user", "band"])
+    if version == "v3":  # the flagged users were replaced, not just dropped
+        assert not (set(luna["user"]) | set(haiku["user"])) & excluded
     return {"luna": luna[~luna["user"].isin(excluded)], "haiku": haiku[~haiku["user"].isin(excluded)]}
 
 
@@ -78,9 +85,14 @@ def draw(ax, maps, marks, title):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--version", choices=("v2", "v3"), default="v3")
+    args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.size": 9.5, "savefig.bbox": "tight", "font.family": "DejaVu Sans"})
-    users = load()
+    users = load(args.version)
+    for m, _ in MODELS:
+        print(m, users[m].groupby("band")["user"].nunique().to_dict())
     data = {(b, m): panel_data(users[m], b) for b, _ in BANDS for m, _ in MODELS}
 
     fig, axes = plt.subplots(2, 2, figsize=(12.5, 7.4))

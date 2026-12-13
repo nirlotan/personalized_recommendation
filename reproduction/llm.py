@@ -121,7 +121,7 @@ def names_of(account_ids, names: Dict[str, str]) -> str:
 
 def user_samples(users: pd.DataFrame, categories: Dict[str, pd.DataFrame], names: Dict[str, str],
                  seed: int = SEED, exclude_target: bool = False,
-                 exclude: Optional[Dict[str, Set[int]]] = None) -> pd.DataFrame:
+                 exclude: Optional[Dict[str, Set[int]]] = None, named_only: bool = False) -> pd.DataFrame:
     """
     The accounts listed in every user's prompt for each condition: a random sample
     of followed accounts, keeping only those with a known name.
@@ -132,6 +132,10 @@ def user_samples(users: pd.DataFrame, categories: Dict[str, pd.DataFrame], names
             reproduces the published setup.
         exclude: per topic, account ids to drop from every condition's sample
             (used to keep a category's entities out of its own prompts).
+        named_only: draw only from accounts with a known name, so that a prompt lists k names
+            whenever the user follows at least k named accounts. The default (False) reproduces
+            the published setup, which draws k accounts and then drops the unnamed ones (the
+            k = 50 prompts then list about 28 names).
 
     Returns:
         One row per user (indexed like `users`): topic and one list of account ids per condition.
@@ -147,6 +151,9 @@ def user_samples(users: pd.DataFrame, categories: Dict[str, pd.DataFrame], names
         if exclude is not None:
             friends = [f for f in friends if f not in exclude[topic]]
             closed_world = [a for a in closed_world if int(a) not in exclude[topic]]
+        if named_only:
+            friends = [f for f in friends if names.get(str(f))]
+            closed_world = [a for a in closed_world if names.get(str(a))]
         row = {"user": user_row, "topic": topic}
         for condition, k in CONDITIONS.items():
             population = friends if k == 50 else closed_world

@@ -27,9 +27,9 @@ ORG_ROWS = [3437, 4673, 5291, 5465, 5584, 5828, 6182, 6530, 6638, 6645, 6814, 72
 POSSIBLE_ORG_ROWS = [4077, 8107, 13393]
 
 
-def main():
-    users = pd.read_csv(RESULTS_DIR / "llm" / "band_per_user_n200.csv.gz", usecols=["user"])["user"]
-    p = pd.read_pickle(DATA_DIR / "users_selected_for_the_experiment2.pkl").reset_index(drop=True).loc[users]
+def screen(rows):
+    """Bot and organization reasons for the given user rows (rows without a reason are not flagged)."""
+    p = pd.read_pickle(DATA_DIR / "users_selected_for_the_experiment2.pkl").reset_index(drop=True).loc[list(rows)]
     for c in ["followers_count", "friends_count", "statuses_count", "favourites_count"]:
         p[c] = pd.to_numeric(p[c], errors="coerce")
     age = (pd.to_datetime(p["collected_at"], utc=True) - pd.to_datetime(p["created_at"], utc=True)).dt.days.clip(lower=1)
@@ -49,9 +49,15 @@ def main():
             reasons[row] = "bot: very active"
         elif weak[row] >= 2:
             reasons[row] = "bot: 2+ weak signals"
+    return reasons
+
+
+def main():
+    users = pd.read_csv(RESULTS_DIR / "llm" / "band_per_user_n200.csv.gz", usecols=["user"])["user"]
+    reasons = screen(users)
     out = pd.DataFrame({"user": list(reasons), "reason": list(reasons.values())}).sort_values("user")
     out.to_csv(RESULTS_DIR / "excluded_users.csv", index=False)
-    print(f"{len(out)} of {len(p)} users excluded:", out["reason"].value_counts().to_dict())
+    print(f"{len(out)} of {len(users)} users excluded:", out["reason"].value_counts().to_dict())
 
 
 if __name__ == "__main__":

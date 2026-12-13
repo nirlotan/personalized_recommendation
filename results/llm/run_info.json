@@ -416,5 +416,54 @@
     "calls_by_model": {
       "openai/gpt-6-luna": 7098
     }
+  },
+  {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "describe_model": "gpt-4o",
+    "parts": [
+      "demographics-v3"
+    ],
+    "calls": 11798,
+    "cost_usd": 5.0811,
+    "budget_usd": 7.0,
+    "cost_by_model": {
+      "openai/gpt-4o": 3.2198,
+      "openai/gpt-6-luna": 1.8613
+    },
+    "calls_by_model": {
+      "openai/gpt-4o": 1798,
+      "openai/gpt-6-luna": 10000
+    }
+  },
+  {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "describe_model": "gpt-4o",
+    "parts": [
+      "demographics-v3"
+    ],
+    "calls": 845,
+    "cost_usd": 0.2326,
+    "budget_usd": 1.5,
+    "cost_by_model": {
+      "openai/gpt-4o": 0.0834,
+      "openai/gpt-6-luna": 0.1492
+    },
+    "calls_by_model": {
+      "openai/gpt-4o": 47,
+      "openai/gpt-6-luna": 798
+    }
+  },
+  {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "parts": [
+      "demographics-v3-claude-batch"
+    ],
+    "calls": 18036,
+    "input_tokens": 24224268,
+    "output_tokens": 4792484,
+    "cost_usd": 2.4093
   }
 ]

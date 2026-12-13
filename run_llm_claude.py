@@ -10,9 +10,12 @@ through the Anthropic SDK; the answer's ranked_ids field is scored like the GPT-
 
     python run_llm_claude.py --pilot 50       # a few synchronous calls, prints the token use and cost
     python run_llm_claude.py --batch          # everything not yet cached, through the Message Batches API
+    python run_llm_claude.py --version v3 --batch   # names drawn from named accounts only (run_llm_demographics_v2.py)
 
 The API key is read from ANTHROPIC_API_KEY or .env.local, and requests go to api.anthropic.com.
-Per-user scores go to results/llm/demographics_v2_<model>_per_user.csv.gz.
+Per-user scores go to results/llm/demographics_<version>_<model>_per_user.csv.gz. In v3 the calls whose
+prompt changes (the k = 50 list, the lists drawn from it and GPT-4o's v3 description) get new cache keys;
+the others are reused.
 """
 
 import argparse
@@ -30,7 +33,7 @@ from reproduction.llm import (ResponseCache, candidates_json, llm_average_precis
                               user_samples)
 from reproduction.llm_demographics import make_demographic_programs
 from run_llm_demographics_bands import shuffled_order
-from run_llm_demographics_v2 import BANDS, PRIVATE, k6_closed, k6_from_50, k12_from_50, k25_from_50, select_users
+from run_llm_demographics_v2 import BANDS, FROM_50, PRIVATE, k6_closed, k6_from_50, k12_from_50, k25_from_50, select_users
 from run_llm_experiments import band_setup
 
 OUT = RESULTS_DIR / "llm"
@@ -58,14 +61,15 @@ def answer_text(message):
     return (m.group(1) if m else text).strip()
 
 
-def build_jobs(users, categories, names, descriptions):
+def build_jobs(users, categories, names, descriptions, version="v2"):
     """(key, band, row, topic, relevant, candidate ids, messages) for every user, band and condition."""
+    v3 = version == "v3"
     _, _, render_demo = make_demographic_programs(None, single_value=True)
-    sample = select_users(users, categories)
+    sample = select_users(users, categories, version)
     jobs = []
     for label, (spec, _) in BANDS.items():
         candidates, exclude, _ = band_setup(users, categories, spec)
-        prompts = user_samples(sample, categories, names, exclude=exclude)
+        prompts = user_samples(sample, categories, names, exclude=exclude, named_only=v3)
         for row, user in sample.iterrows():
             cands = candidates[user["topic"]]
             relevant = [f for f in user["friends_ids"] if f in set(cands["twitter_user_id"])]
@@ -93,7 +97,8 @@ def build_jobs(users, categories, names, descriptions):
                 else:
                     msgs = ranker_messages("personal", followed_accounts=names_of(prompts.at[row, f"llm_{cond}"], names),
                                            potential_accounts=text)
-                key = f"b{label.replace('-', '_')}-{cond.replace('-', '')}-{row}"
+                tag = "named" if v3 and (cond in FROM_50 or cond == "gpt-4o") else ""
+                key = f"b{label.replace('-', '_')}-{cond.replace('-', '')}{tag}-{row}"
                 jobs.append((key, label, row, user["topic"], relevant, order, msgs))
     return jobs
 
@@ -113,6 +118,7 @@ def main():
     p.add_argument("--pilot", type=int, default=0, help="run this many random uncached jobs synchronously")
     p.add_argument("--batch", action="store_true", help="submit every uncached job as one message batch and wait for it")
     p.add_argument("--max-cost", type=float, default=15.0, help="refuse to submit a batch estimated above this (USD)")
+    p.add_argument("--version", default="v2", choices=["v2", "v3"])
     args = p.parse_args()
 
     import anthropic
@@ -121,8 +127,8 @@ def main():
     users = load_users(categories)
     metadata = load_metadata()
     names = dict(zip(metadata["twitter_id"].astype(str), metadata["name"]))
-    descriptions = pd.read_csv(PRIVATE / "descriptions_gpt-4o_v2.csv").set_index("row")["description"]
-    jobs = build_jobs(users, categories, names, descriptions)
+    descriptions = pd.read_csv(PRIVATE / f"descriptions_gpt-4o_{args.version}.csv").set_index("row")["description"]
+    jobs = build_jobs(users, categories, names, descriptions, args.version)
     cache = ResponseCache(OUT / "cache" / f"{MODEL}.jsonl")
     usage_path = OUT / "cache" / f"{MODEL}_usage.jsonl"
     todo = [j for j in jobs if cache.get(j[0]) is None]
@@ -181,7 +187,7 @@ def main():
     if mode and (spent_in or spent_out):
         info_path = OUT / "run_info.json"
         runs = json.loads(info_path.read_text())
-        runs.append({"model": MODEL, "reasoning_effort": "low", "parts": [f"demographics-v2-claude-{mode}"], "calls": n_calls,
+        runs.append({"model": MODEL, "reasoning_effort": "low", "parts": [f"demographics-{args.version}-claude-{mode}"], "calls": n_calls,
                      "input_tokens": spent_in, "output_tokens": spent_out,
                      "cost_usd": round(cost(spent_in, spent_out, mode == "batch"), 4)})
         info_path.write_text(json.dumps(runs, indent=2))
@@ -193,13 +199,13 @@ def main():
         if response is None:
             continue
         r = rows.setdefault((label, row), {"user": row, "topic": topic, "band": label, "n_relevant": len(relevant)})
-        cond = key.split("-")[1]
+        cond = key.split("-")[1].removesuffix("named")
         cond = "gpt-4o" if cond == "gpt4o" else cond
         r[f"ap_{cond}"] = llm_average_precision(response, relevant)
         r[f"returned_{cond}"] = len(set(ranked_ids(response)) & set(order))
     res = pd.DataFrame(rows.values())
     if len(res):
-        res.to_csv(OUT / f"demographics_v2_{MODEL}_per_user.csv.gz", index=False)
+        res.to_csv(OUT / f"demographics_{args.version}_{MODEL}_per_user.csv.gz", index=False)
         print(res.groupby("band")[[c for c in res.columns if c.startswith("ap_")]].mean().round(3).to_string())
 
 
