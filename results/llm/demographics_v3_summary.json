@@ -1,0 +1,1295 @@
+{
+  "filter": {
+    "max_follows": 2000,
+    "min_entities": 30,
+    "users": 544
+  },
+  "users": 1789,
+  "users_by_category": {
+    "MusicalArtist": 200,
+    "news": 200,
+    "Comedian": 200,
+    "Politician": 200,
+    "TelevisionStation": 189,
+    "Actor": 200,
+    "TelevisionShow": 200,
+    "SportsTeam": 200,
+    "Journalist": 200
+  },
+  "user_stats": {
+    "follows": {
+      "min": 68,
+      "mean": 2235.9,
+      "median": 1940.0,
+      "max": 5000
+    },
+    "category_entities": {
+      "min": 11,
+      "mean": 48.2,
+      "median": 44.0,
+      "max": 147
+    },
+    "names_given": {
+      "min": 45,
+      "mean": 50.0,
+      "median": 50.0,
+      "max": 50
+    },
+    "names_given_le_25": 0.0,
+    "names_k6of50": {
+      "min": 6,
+      "mean": 6.0,
+      "median": 6.0,
+      "max": 6
+    },
+    "names_k12of50": {
+      "min": 12,
+      "mean": 12.0,
+      "median": 12.0,
+      "max": 12
+    },
+    "names_k25of50": {
+      "min": 25,
+      "mean": 25.0,
+      "median": 25.0,
+      "max": 25
+    }
+  },
+  "leak_4o": 13,
+  "shuffled": {
+    "1-20": {
+      "users": 1743,
+      "users_by_category": {
+        "Actor": 187,
+        "Comedian": 199,
+        "Journalist": 198,
+        "MusicalArtist": 187,
+        "Politician": 199,
+        "SportsTeam": 194,
+        "TelevisionShow": 195,
+        "TelevisionStation": 187,
+        "news": 197
+      },
+      "map": {
+        "random": 0.4559,
+        "popularity": 0.549,
+        "ap_baseline": 0.5878,
+        "ap_gpt-4o": 0.6146,
+        "ap_k6": 0.6526,
+        "ap_k12": 0.6684,
+        "ap_k25": 0.6761,
+        "ap_k6of50": 0.6741,
+        "ap_k12of50": 0.6947,
+        "ap_k25of50": 0.7098,
+        "ap_k50": 0.7217,
+        "socialvec": 0.6577
+      },
+      "tests": {
+        "4o_vs_baseline": 3.016778189376151e-08,
+        "baseline_vs_popularity": 3.81557251719413e-24,
+        "4o_vs_socialvec": 9.819602663718952e-11,
+        "k12_vs_4o": 1.370076437318318e-26,
+        "k50_vs_socialvec": 1.0224259236784655e-42,
+        "k25of50_vs_k25": 5.261922591612399e-08,
+        "k50_vs_k25of50": 3.14217376504811e-06,
+        "k12of50_vs_k12": 1.3373592898491854e-05,
+        "k25of50_vs_k12of50": 5.2491090067753385e-06,
+        "k6of50_vs_k6": 0.027212961980036074
+      }
+    },
+    "81-100": {
+      "users": 1789,
+      "users_by_category": {
+        "Actor": 200,
+        "Comedian": 200,
+        "Journalist": 200,
+        "MusicalArtist": 200,
+        "Politician": 200,
+        "SportsTeam": 200,
+        "TelevisionShow": 200,
+        "TelevisionStation": 189,
+        "news": 200
+      },
+      "map": {
+        "random": 0.2576,
+        "popularity": 0.2954,
+        "ap_baseline": 0.2813,
+        "ap_gpt-4o": 0.3436,
+        "ap_k6": 0.3789,
+        "ap_k12": 0.3918,
+        "ap_k25": 0.393,
+        "ap_k6of50": 0.4358,
+        "ap_k12of50": 0.4503,
+        "ap_k25of50": 0.4775,
+        "ap_k50": 0.4927,
+        "socialvec": 0.4187
+      },
+      "tests": {
+        "4o_vs_baseline": 7.666419962215079e-35,
+        "baseline_vs_popularity": 0.25377686452955084,
+        "4o_vs_socialvec": 6.785047644980242e-21,
+        "k12_vs_4o": 6.619274423691978e-11,
+        "k50_vs_socialvec": 1.2323727171930013e-20,
+        "k25of50_vs_k25": 2.9747448688736407e-28,
+        "k50_vs_k25of50": 0.0018880634695948933,
+        "k12of50_vs_k12": 6.595980940456717e-14,
+        "k25of50_vs_k12of50": 5.106760661963465e-09,
+        "k6of50_vs_k6": 4.6644660808654906e-14
+      }
+    }
+  },
+  "shuffled_filtered": {
+    "1-20": {
+      "users": 537,
+      "users_by_category": {
+        "Actor": 73,
+        "Comedian": 64,
+        "Journalist": 74,
+        "MusicalArtist": 59,
+        "Politician": 72,
+        "SportsTeam": 47,
+        "TelevisionShow": 45,
+        "TelevisionStation": 37,
+        "news": 66
+      },
+      "map": {
+        "random": 0.474,
+        "popularity": 0.5996,
+        "ap_baseline": 0.6457,
+        "ap_gpt-4o": 0.6504,
+        "ap_k6": 0.6744,
+        "ap_k12": 0.6896,
+        "ap_k25": 0.7022,
+        "ap_k6of50": 0.7024,
+        "ap_k12of50": 0.7066,
+        "ap_k25of50": 0.7206,
+        "ap_k50": 0.7336,
+        "socialvec": 0.6861
+      },
+      "tests": {
+        "4o_vs_baseline": 0.4300524218936925,
+        "baseline_vs_popularity": 3.245051849129109e-11,
+        "4o_vs_socialvec": 2.1651989738215687e-05,
+        "k12_vs_4o": 9.233908065790112e-09,
+        "k50_vs_socialvec": 4.804334504556076e-10,
+        "k25of50_vs_k25": 0.08438820679594107,
+        "k50_vs_k25of50": 0.001035030917378191,
+        "k12of50_vs_k12": 0.05248344492546787,
+        "k25of50_vs_k12of50": 0.004256931189735249,
+        "k6of50_vs_k6": 0.03605345502456291
+      }
+    },
+    "81-100": {
+      "users": 544,
+      "users_by_category": {
+        "Actor": 74,
+        "Comedian": 64,
+        "Journalist": 74,
+        "MusicalArtist": 61,
+        "Politician": 72,
+        "SportsTeam": 48,
+        "TelevisionShow": 48,
+        "TelevisionStation": 37,
+        "news": 66
+      },
+      "map": {
+        "random": 0.2466,
+        "popularity": 0.2858,
+        "ap_baseline": 0.2825,
+        "ap_gpt-4o": 0.3407,
+        "ap_k6": 0.3638,
+        "ap_k12": 0.3589,
+        "ap_k25": 0.3678,
+        "ap_k6of50": 0.417,
+        "ap_k12of50": 0.4222,
+        "ap_k25of50": 0.4588,
+        "ap_k50": 0.4831,
+        "socialvec": 0.4189
+      },
+      "tests": {
+        "4o_vs_baseline": 8.686505127671505e-08,
+        "baseline_vs_popularity": 0.4702817898393564,
+        "4o_vs_socialvec": 7.79423298307841e-08,
+        "k12_vs_4o": 0.044486298531239296,
+        "k50_vs_socialvec": 8.239358838358482e-06,
+        "k25of50_vs_k25": 3.940458612212112e-09,
+        "k50_vs_k25of50": 0.01897626807306416,
+        "k12of50_vs_k12": 3.756897197685998e-06,
+        "k25of50_vs_k12of50": 0.00017281355473001376,
+        "k6of50_vs_k6": 0.000532613977271497
+      }
+    }
+  },
+  "attributes": {
+    "Gender": {
+      "values": [
+        "Female",
+        "Male",
+        "Not stated"
+      ],
+      "counts": {
+        "Male": 985,
+        "Female": 804
+      },
+      "multiple": 0,
+      "by_category": {
+        "Actor": {
+          "Male": 110,
+          "Female": 90
+        },
+        "Comedian": {
+          "Female": 105,
+          "Male": 95
+        },
+        "Journalist": {
+          "Female": 117,
+          "Male": 83
+        },
+        "MusicalArtist": {
+          "Female": 103,
+          "Male": 97
+        },
+        "Politician": {
+          "Female": 112,
+          "Male": 88
+        },
+        "SportsTeam": {
+          "Male": 174,
+          "Female": 26
+        },
+        "TelevisionShow": {
+          "Male": 112,
+          "Female": 88
+        },
+        "TelevisionStation": {
+          "Male": 110,
+          "Female": 79
+        },
+        "news": {
+          "Male": 116,
+          "Female": 84
+        }
+      }
+    },
+    "Age": {
+      "values": [
+        "Under 30",
+        "30s",
+        "40s",
+        "Middle-aged",
+        "50 or older",
+        "Not stated"
+      ],
+      "counts": {
+        "40s": 724,
+        "30s": 686,
+        "Under 30": 219,
+        "50 or older": 157,
+        "Middle-aged": 3
+      },
+      "multiple": 60,
+      "by_category": {
+        "Actor": {
+          "40s": 81,
+          "30s": 76,
+          "Under 30": 25,
+          "50 or older": 18
+        },
+        "Comedian": {
+          "40s": 88,
+          "30s": 81,
+          "50 or older": 23,
+          "Under 30": 8
+        },
+        "Journalist": {
+          "40s": 110,
+          "30s": 57,
+          "50 or older": 31,
+          "Under 30": 2
+        },
+        "MusicalArtist": {
+          "30s": 74,
+          "Under 30": 72,
+          "40s": 42,
+          "50 or older": 12
+        },
+        "Politician": {
+          "40s": 107,
+          "30s": 61,
+          "50 or older": 23,
+          "Under 30": 7,
+          "Middle-aged": 2
+        },
+        "SportsTeam": {
+          "30s": 107,
+          "Under 30": 61,
+          "40s": 30,
+          "50 or older": 2
+        },
+        "TelevisionShow": {
+          "30s": 86,
+          "40s": 85,
+          "Under 30": 17,
+          "50 or older": 12
+        },
+        "TelevisionStation": {
+          "40s": 81,
+          "30s": 73,
+          "Under 30": 23,
+          "50 or older": 11,
+          "Middle-aged": 1
+        },
+        "news": {
+          "40s": 100,
+          "30s": 71,
+          "50 or older": 25,
+          "Under 30": 4
+        }
+      }
+    },
+    "Ethnicity": {
+      "values": [
+        "Caucasian / White",
+        "African American / Black",
+        "Hispanic / Latino",
+        "Asian",
+        "Mixed / diverse",
+        "Not stated"
+      ],
+      "counts": {
+        "Caucasian / White": 1588,
+        "African American / Black": 158,
+        "Hispanic / Latino": 18,
+        "Asian": 13,
+        "Mixed / diverse": 8,
+        "Not stated": 4
+      },
+      "multiple": 21,
+      "by_category": {
+        "Actor": {
+          "Caucasian / White": 180,
+          "African American / Black": 13,
+          "Asian": 4,
+          "Not stated": 1,
+          "Hispanic / Latino": 1,
+          "Mixed / diverse": 1
+        },
+        "Comedian": {
+          "Caucasian / White": 192,
+          "African American / Black": 6,
+          "Hispanic / Latino": 1,
+          "Asian": 1
+        },
+        "Journalist": {
+          "Caucasian / White": 190,
+          "African American / Black": 10
+        },
+        "MusicalArtist": {
+          "Caucasian / White": 130,
+          "African American / Black": 55,
+          "Hispanic / Latino": 6,
+          "Mixed / diverse": 4,
+          "Asian": 3,
+          "Not stated": 2
+        },
+        "Politician": {
+          "Caucasian / White": 185,
+          "African American / Black": 14,
+          "Mixed / diverse": 1
+        },
+        "SportsTeam": {
+          "Caucasian / White": 178,
+          "African American / Black": 18,
+          "Hispanic / Latino": 2,
+          "Mixed / diverse": 1,
+          "Asian": 1
+        },
+        "TelevisionShow": {
+          "Caucasian / White": 178,
+          "African American / Black": 17,
+          "Hispanic / Latino": 3,
+          "Asian": 2
+        },
+        "TelevisionStation": {
+          "Caucasian / White": 169,
+          "African American / Black": 15,
+          "Hispanic / Latino": 3,
+          "Asian": 2
+        },
+        "news": {
+          "Caucasian / White": 186,
+          "African American / Black": 10,
+          "Hispanic / Latino": 2,
+          "Not stated": 1,
+          "Mixed / diverse": 1
+        }
+      }
+    },
+    "Education": {
+      "values": [
+        "High school",
+        "Some higher education",
+        "College / university degree",
+        "Graduate degree",
+        "Higher education, level not stated",
+        "Not stated"
+      ],
+      "counts": {
+        "Higher education, level not stated": 1736,
+        "High school": 34,
+        "College / university degree": 10,
+        "Some higher education": 5,
+        "Graduate degree": 3,
+        "Not stated": 1
+      },
+      "multiple": 0,
+      "by_category": {
+        "Actor": {
+          "Higher education, level not stated": 196,
+          "High school": 3,
+          "College / university degree": 1
+        },
+        "Comedian": {
+          "Higher education, level not stated": 197,
+          "College / university degree": 2,
+          "High school": 1
+        },
+        "Journalist": {
+          "Higher education, level not stated": 198,
+          "College / university degree": 2
+        },
+        "MusicalArtist": {
+          "Higher education, level not stated": 188,
+          "High school": 9,
+          "Some higher education": 2,
+          "Not stated": 1
+        },
+        "Politician": {
+          "Higher education, level not stated": 199,
+          "High school": 1
+        },
+        "SportsTeam": {
+          "Higher education, level not stated": 188,
+          "High school": 11,
+          "Some higher education": 1
+        },
+        "TelevisionShow": {
+          "Higher education, level not stated": 195,
+          "High school": 3,
+          "College / university degree": 1,
+          "Graduate degree": 1
+        },
+        "TelevisionStation": {
+          "Higher education, level not stated": 182,
+          "High school": 4,
+          "College / university degree": 2,
+          "Some higher education": 1
+        },
+        "news": {
+          "Higher education, level not stated": 193,
+          "High school": 2,
+          "College / university degree": 2,
+          "Graduate degree": 2,
+          "Some higher education": 1
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "user": 1123,
+      "category": "Musical artists",
+      "n_names": 50,
+      "known_entities": [
+        [
+          "Joe Biden",
+          "JoeBiden",
+          "Politicians"
+        ],
+        [
+          "Stephen Colbert",
+          "StephenAtHome",
+          "Comedians"
+        ],
+        [
+          "Eric Alper \ud83c\udfa7",
+          "ThatEricAlper",
+          "Journalists"
+        ],
+        [
+          "Elizabeth Warren",
+          "ewarren",
+          "Politicians"
+        ],
+        [
+          "Danny DeVito",
+          "DannyDeVito",
+          "Comedians"
+        ],
+        [
+          "Mika Brzezinski",
+          "morningmika",
+          "Journalists"
+        ],
+        [
+          "Raja Krishnamoorthi",
+          "CongressmanRaja",
+          "Politicians"
+        ],
+        [
+          "Elizabeth Warren",
+          "SenWarren",
+          "Politicians"
+        ],
+        [
+          "Joy Reid",
+          "JoyAnnReid",
+          "Journalists"
+        ],
+        [
+          "Tom Steyer",
+          "TomSteyer",
+          "Politicians"
+        ],
+        [
+          "Ben Jacobs",
+          "Bencjacobs",
+          "Journalists"
+        ],
+        [
+          "Steve Schmidt",
+          "SteveSchmidtSES",
+          "Politicians"
+        ],
+        [
+          "Sean Spicer",
+          "seanspicer",
+          "Politicians"
+        ],
+        [
+          "Jimmy Kimmel",
+          "jimmykimmel",
+          "Comedians"
+        ],
+        [
+          "Michelle Obama",
+          "MichelleObama",
+          "Politicians"
+        ],
+        [
+          "Jim Acosta",
+          "Acosta",
+          "Journalists"
+        ],
+        [
+          "Jim Carrey",
+          "JimCarrey",
+          "Actors"
+        ],
+        [
+          "Scott James Kyle",
+          "ScottJKyle1",
+          "Actors"
+        ],
+        [
+          "Wendell Pierce",
+          "WendellPierce",
+          "Actors"
+        ],
+        [
+          "Jaime Harrison",
+          "harrisonjaime",
+          "Politicians"
+        ],
+        [
+          "John Dickerson",
+          "jdickerson",
+          "Journalists"
+        ],
+        [
+          "Chuck Schumer",
+          "SenSchumer",
+          "Politicians"
+        ],
+        [
+          "Kyle Richards",
+          "KyleRichards",
+          "Actors"
+        ],
+        [
+          "Pete Buttigieg",
+          "PeteButtigieg",
+          "Politicians"
+        ],
+        [
+          "Outlander",
+          "Outlander_STARZ",
+          "TV shows"
+        ],
+        [
+          "Faith Hill",
+          "FaithHill",
+          "Musical artists"
+        ],
+        [
+          "Robert Downey Jr",
+          "RobertDowneyJr",
+          "Actors"
+        ],
+        [
+          "Rep. Jamie Raskin",
+          "RepRaskin",
+          "Politicians"
+        ],
+        [
+          "Joe Walsh",
+          "WalshFreedom",
+          "Politicians"
+        ],
+        [
+          "Rep. Eric Swalwell",
+          "RepSwalwell",
+          "Politicians"
+        ],
+        [
+          "Tim McGraw",
+          "TheTimMcGraw",
+          "Musical artists"
+        ],
+        [
+          "Elon Musk",
+          "elonmusk",
+          "Politicians"
+        ]
+      ],
+      "description": "The user is most likely a Caucasian woman in her 40s with higher education."
+    },
+    {
+      "user": 8669,
+      "category": "Sports teams",
+      "n_names": 50,
+      "known_entities": [
+        [
+          "Taco Bell",
+          "tacobell",
+          "Food chains"
+        ],
+        [
+          "This Is Us",
+          "NBCThisisUs",
+          "TV shows"
+        ],
+        [
+          "FearTWD",
+          "FearTWD",
+          "TV shows"
+        ],
+        [
+          "G a b r i e l - I g l e s i a s",
+          "fluffyguy",
+          "Comedians"
+        ],
+        [
+          "Ryan Reynolds",
+          "VancityReynolds",
+          "Actors"
+        ],
+        [
+          "Dwayne Johnson",
+          "TheRock",
+          "Actors"
+        ],
+        [
+          "Sofia Vergara",
+          "SofiaVergara",
+          "Actors"
+        ],
+        [
+          "chris pratt",
+          "prattprattpratt",
+          "Actors"
+        ],
+        [
+          "Maroon 5",
+          "maroon5",
+          "Musical artists"
+        ],
+        [
+          "KTVU",
+          "KTVU",
+          "TV stations"
+        ],
+        [
+          "Mark Ruffalo",
+          "MarkRuffalo",
+          "Actors"
+        ],
+        [
+          "Bruno Mars",
+          "BrunoMars",
+          "Musical artists"
+        ],
+        [
+          "Mario Lopez",
+          "mariolopezviva",
+          "Actors"
+        ],
+        [
+          "matthew perry",
+          "MatthewPerry",
+          "Actors"
+        ],
+        [
+          "Tisha4real",
+          "TishaCampblMrtn",
+          "Comedians"
+        ],
+        [
+          "Rev Run",
+          "RevRunWisdom",
+          "Musical artists"
+        ],
+        [
+          "CNN Breaking News",
+          "cnnbrk",
+          "TV stations"
+        ],
+        [
+          "Anderson Cooper 360\u00b0",
+          "AC360",
+          "News outlets"
+        ],
+        [
+          "Khlo\u00e9",
+          "khloekardashian",
+          "Actors"
+        ],
+        [
+          "Steve Carell",
+          "SteveCarell",
+          "Actors"
+        ],
+        [
+          "Tommy Chong",
+          "tommychong",
+          "Comedians"
+        ],
+        [
+          "P!nk",
+          "Pink",
+          "Musical artists"
+        ],
+        [
+          "Dr. Dre",
+          "drdre",
+          "Actors"
+        ],
+        [
+          "billy eichner",
+          "billyeichner",
+          "Comedians"
+        ],
+        [
+          "Tom Hanks",
+          "tomhanks",
+          "Actors"
+        ],
+        [
+          "Elizabeth Banks",
+          "ElizabethBanks",
+          "Actors"
+        ],
+        [
+          "Perez Hilton",
+          "PerezHilton",
+          "Actors"
+        ],
+        [
+          "Kourtney Kardashian",
+          "kourtneykardash",
+          "Actors"
+        ],
+        [
+          "Christina Aguilera",
+          "xtina",
+          "Musical artists"
+        ],
+        [
+          "Jennifer Hudson",
+          "IAMJHUD",
+          "Actors"
+        ],
+        [
+          "Kelly!",
+          "KellyOsbourne",
+          "Actors"
+        ],
+        [
+          "Marshall Mathers",
+          "Eminem",
+          "Musical artists"
+        ],
+        [
+          "Bette Midler",
+          "BetteMidler",
+          "Musical artists"
+        ]
+      ],
+      "description": "The user is most likely a Caucasian woman in her 30s with higher education."
+    },
+    {
+      "user": 4228,
+      "category": "Politicians",
+      "n_names": 50,
+      "known_entities": [
+        [
+          "Oprah Winfrey",
+          "Oprah",
+          "Actors"
+        ],
+        [
+          "Maya Wiley",
+          "mayawiley",
+          "Politicians"
+        ],
+        [
+          "Pam Keith",
+          "PamKeithFL",
+          "Politicians"
+        ],
+        [
+          "DL Hughley",
+          "RealDLHughley",
+          "Actors"
+        ],
+        [
+          "Steve Schmidt",
+          "SteveSchmidtSES",
+          "Politicians"
+        ],
+        [
+          "Ashley Nicole Black",
+          "ashleyn1cole",
+          "Actors"
+        ],
+        [
+          "Sunny Hostin",
+          "sunny",
+          "Journalists"
+        ],
+        [
+          "A N G E L A | R Y E",
+          "angela_rye",
+          "Journalists"
+        ],
+        [
+          "Aaron Rupar",
+          "atrupar",
+          "Journalists"
+        ],
+        [
+          "Malcolm Nance",
+          "MalcolmNance",
+          "Journalists"
+        ],
+        [
+          "AprilDRyan",
+          "AprilDRyan",
+          "Journalists"
+        ],
+        [
+          "Bill Maher",
+          "billmaher",
+          "Comedians"
+        ],
+        [
+          "Leslie Jones \ud83e\udd8b",
+          "Lesdoggg",
+          "Comedians"
+        ],
+        [
+          "Anderson Cooper 360\u00b0",
+          "AC360",
+          "News outlets"
+        ],
+        [
+          "Symone D. Sanders",
+          "SymoneDSanders",
+          "Politicians"
+        ],
+        [
+          "Sheryl Underwood",
+          "sherylunderwood",
+          "Actors"
+        ],
+        [
+          "\u2b50Jill Scott\u2b50",
+          "missjillscott",
+          "Musical artists"
+        ],
+        [
+          "Ellen DeGeneres",
+          "TheEllenShow",
+          "Comedians"
+        ],
+        [
+          "Elle Duncan",
+          "elleduncanESPN",
+          "Journalists"
+        ],
+        [
+          "ICE T",
+          "FINALLEVEL",
+          "Musical artists"
+        ],
+        [
+          "Rihanna",
+          "rihanna",
+          "Musical artists"
+        ],
+        [
+          "Tiffany Cross",
+          "TiffanyDCross",
+          "TV hosts"
+        ],
+        [
+          "Yamiche Alcindor",
+          "Yamiche",
+          "Journalists"
+        ],
+        [
+          "iamcardib",
+          "iamcardib",
+          "Musical artists"
+        ],
+        [
+          "Joy Behar",
+          "JoyVBehar",
+          "Comedians"
+        ],
+        [
+          "Elie Mystal",
+          "ElieNYC",
+          "Journalists"
+        ],
+        [
+          "Katie Porter",
+          "katieporteroc",
+          "Politicians"
+        ],
+        [
+          "Stephen Colbert",
+          "StephenAtHome",
+          "Comedians"
+        ],
+        [
+          "BEYONC\u00c9",
+          "Beyonce",
+          "Musical artists"
+        ],
+        [
+          "CNN Breaking News",
+          "cnnbrk",
+          "TV stations"
+        ],
+        [
+          "Meek Mill",
+          "MeekMill",
+          "Musical artists"
+        ],
+        [
+          "Don Lemon",
+          "donlemon",
+          "News outlets"
+        ],
+        [
+          "Rickey Smiley",
+          "RickeySmiley",
+          "Actors"
+        ],
+        [
+          "Rachel Maddow MSNBC",
+          "maddow",
+          "News outlets"
+        ],
+        [
+          "CNN",
+          "CNN",
+          "TV stations"
+        ],
+        [
+          "Jim Acosta",
+          "Acosta",
+          "Journalists"
+        ]
+      ],
+      "description": "The user is most likely a female in their 30s, African American or Black, with a higher education level."
+    },
+    {
+      "user": 13168,
+      "category": "News outlets",
+      "n_names": 50,
+      "known_entities": [
+        [
+          "MATT DRUDGE",
+          "DRUDGE",
+          "Journalists"
+        ],
+        [
+          "Jill Wine-Banks",
+          "JillWineBanks",
+          "Politicians"
+        ],
+        [
+          "John Fetterman",
+          "JohnFetterman",
+          "Politicians"
+        ],
+        [
+          "Condoleezza Rice",
+          "CondoleezzaRice",
+          "Politicians"
+        ],
+        [
+          "EJ Dionne",
+          "EJDionne",
+          "Journalists"
+        ],
+        [
+          "James Carville",
+          "JamesCarville",
+          "Politicians"
+        ],
+        [
+          "Ezra Klein",
+          "ezraklein",
+          "Journalists"
+        ],
+        [
+          "Benjamin Wittes",
+          "benjaminwittes",
+          "Journalists"
+        ],
+        [
+          "Ari Melber",
+          "AriMelber",
+          "Journalists"
+        ],
+        [
+          "Nicolle Wallace",
+          "NicolleDWallace",
+          "Politicians"
+        ],
+        [
+          "Kamala Harris",
+          "SenKamalaHarris",
+          "Politicians"
+        ],
+        [
+          "Pete Buttigieg",
+          "PeteButtigieg",
+          "Politicians"
+        ],
+        [
+          "Steve Schmidt",
+          "SteveSchmidtSES",
+          "Politicians"
+        ],
+        [
+          "Harry Litman",
+          "harrylitman",
+          "Politicians"
+        ],
+        [
+          "State of the Union",
+          "CNNSotu",
+          "TV shows"
+        ],
+        [
+          "Dana Bash",
+          "DanaBashCNN",
+          "Journalists"
+        ],
+        [
+          "Barack Obama",
+          "BarackObama",
+          "Politicians"
+        ],
+        [
+          "Rep. Jamie Raskin",
+          "RepRaskin",
+          "Politicians"
+        ],
+        [
+          "Jonathan Swan",
+          "jonathanvswan",
+          "Journalists"
+        ],
+        [
+          "David Fahrenthold",
+          "Fahrenthold",
+          "Journalists"
+        ],
+        [
+          "Daniel Dale",
+          "ddale8",
+          "Journalists"
+        ],
+        [
+          "David Plouffe",
+          "davidplouffe",
+          "Politicians"
+        ],
+        [
+          "Joyce Alene",
+          "JoyceWhiteVance",
+          "Politicians"
+        ],
+        [
+          "Elon Musk",
+          "elonmusk",
+          "Politicians"
+        ],
+        [
+          "Jonathan Greenblatt",
+          "JGreenblattADL",
+          "Politicians"
+        ],
+        [
+          "Steven Rattner",
+          "SteveRattner",
+          "Journalists"
+        ],
+        [
+          "Dan Rather",
+          "DanRather",
+          "TV hosts"
+        ],
+        [
+          "Jeff Zeleny",
+          "jeffzeleny",
+          "TV hosts"
+        ],
+        [
+          "Chris Cillizza",
+          "CillizzaCNN",
+          "Journalists"
+        ],
+        [
+          "John Avlon",
+          "JohnAvlon",
+          "Journalists"
+        ]
+      ],
+      "description": "The user is most likely a Caucasian male in their 50s with higher education."
+    }
+  ],
+  "stage2_example": {
+    "user": 1123,
+    "band": "81-100",
+    "description": "The user is most likely a Caucasian woman in her 40s with higher education.",
+    "candidates_json": "[{\"twitter_user_id\":211918431,\"twitter_name\":\"Kid Rock\"},{\"twitter_user_id\":200329893,\"twitter_name\":\"SUMMER WALKER\"},{\"twitter_user_id\":238687719,\"twitter_name\":\"Big Speaker\"},{\"twitter_user_id\":772789437063368704,\"twitter_name\":\"Polo.G\\ud83d\\udc10\"},{\"twitter_user_id\":874896877,\"twitter_name\":\"Dionne Warwick\"},{\"twitter_user_id\":32626129,\"twitter_name\":\"Kaya Jones\"},{\"twitter_user_id\":40156330,\"twitter_name\":\"Scott Gottlieb, MD\"},{\"twitter_user_id\":32876210,\"twitter_name\":\"Richard Marx\"},{\"twitter_user_id\":17879692,\"twitter_name\":\"Ted Nugent\"},{\"twitter_user_id\":50735431,\"twitter_name\":\"Nancy Sinatra\"},{\"twitter_user_id\":63769373,\"twitter_name\":\"Travis Tritt\"},{\"twitter_user_id\":36169080,\"twitter_name\":\"Barbra Streisand\"},{\"twitter_user_id\":43383705,\"twitter_name\":\"Bruce Springsteen\"},{\"twitter_user_id\":28420827,\"twitter_name\":\"ICE T\"},{\"twitter_user_id\":39878074,\"twitter_name\":\"Ari Lennox\"},{\"twitter_user_id\":23702397,\"twitter_name\":\"TEYANA M.J. SHUMPERT\"},{\"twitter_user_id\":16869718,\"twitter_name\":\"John Rich\"},{\"twitter_user_id\":12266442,\"twitter_name\":\"Janelle Mon\\u00e1e, Cindi\"},{\"twitter_user_id\":568545739,\"twitter_name\":\"STINKY JOE\"},{\"twitter_user_id\":23023236,\"twitter_name\":\"Tom Morello\"}]",
+    "response": "[36169080, 43383705, 32876210, 874896877, 50735431, 40156330, 23023236, 211918431, 63769373, 12266442, 28420827, 16869718, 32626129, 238687719, 200329893, 23702397, 772789437063368704, 17879692, 568545739]\n[[ ## completed ##]]",
+    "ranked": [
+      [
+        36169080,
+        "Barbra Streisand",
+        false
+      ],
+      [
+        43383705,
+        "Bruce Springsteen",
+        false
+      ],
+      [
+        32876210,
+        "Richard Marx",
+        true
+      ],
+      [
+        874896877,
+        "Dionne Warwick",
+        false
+      ],
+      [
+        50735431,
+        "Nancy Sinatra",
+        false
+      ],
+      [
+        40156330,
+        "Scott Gottlieb, MD",
+        false
+      ],
+      [
+        23023236,
+        "Tom Morello",
+        false
+      ],
+      [
+        211918431,
+        "Kid Rock",
+        false
+      ],
+      [
+        63769373,
+        "Travis Tritt",
+        false
+      ],
+      [
+        12266442,
+        "Janelle Mon\u00e1e, Cindi",
+        false
+      ],
+      [
+        28420827,
+        "ICE T",
+        false
+      ],
+      [
+        16869718,
+        "John Rich",
+        false
+      ],
+      [
+        32626129,
+        "Kaya Jones",
+        false
+      ],
+      [
+        238687719,
+        "Big Speaker",
+        false
+      ],
+      [
+        200329893,
+        "SUMMER WALKER",
+        false
+      ],
+      [
+        23702397,
+        "TEYANA M.J. SHUMPERT",
+        false
+      ],
+      [
+        772789437063368704,
+        "Polo.G\ud83d\udc10",
+        false
+      ],
+      [
+        17879692,
+        "Ted Nugent",
+        false
+      ],
+      [
+        568545739,
+        "STINKY JOE",
+        false
+      ]
+    ],
+    "relevant": [
+      "Richard Marx"
+    ],
+    "ap": 0.3333333333333333
+  }
+}
